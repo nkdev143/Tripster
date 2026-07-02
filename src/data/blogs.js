@@ -1,0 +1,58 @@
+export const blogs = [
+  {
+    id: 'b1',
+    title: '10 Hidden Beaches You Won\u2019t Find on Google Maps',
+    category: 'Guides',
+    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=900',
+    date: 'Jun 12, 2026',
+    excerpt: 'From volcanic black-sand coves to secret lagoons reachable only by boat, these shores stay wonderfully quiet.',
+    readTime: '6 min read',
+  },
+  {
+    id: 'b2',
+    title: 'Packing Light: The Only Carry-On Checklist You Need',
+    category: 'Tips',
+    image: 'https://images.unsplash.com/photo-1553531384-cc64ac80f931?q=80&w=900',
+    date: 'Jun 3, 2026',
+    excerpt: 'Two weeks, one bag. Here is exactly what seasoned travelers pack and what they always leave behind.',
+    readTime: '4 min read',
+  },
+  {
+    id: 'b3',
+    title: 'Best Destinations to Visit This Winter',
+    category: 'Best Destinations',
+    image: 'https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?q=80&w=900',
+    date: 'May 22, 2026',
+    excerpt: 'Skip the crowds and the peak-season prices with this list of underrated winter escapes.',
+    readTime: '7 min read',
+  },
+  {
+    id: 'b4',
+    title: 'New Visa-Free Travel Rules You Should Know About',
+    category: 'Travel News',
+    image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=900',
+    date: 'May 10, 2026',
+    excerpt: 'A round-up of the latest entry requirement changes across popular destinations this season.',
+    readTime: '5 min read',
+  },
+  {
+    id: 'b5',
+    title: 'A Food Lover\u2019s Guide to Kyoto\u2019s Back Alleys',
+    category: 'Guides',
+    image: 'https://images.unsplash.com/photo-1553621042-f6e147245754?q=80&w=900',
+    date: 'Apr 29, 2026',
+    excerpt: 'Beyond the sushi counters: where locals actually eat in Japan\u2019s old capital.',
+    readTime: '8 min read',
+  },
+  {
+    id: 'b6',
+    title: 'Solo Travel 101: Staying Safe While Exploring Alone',
+    category: 'Tips',
+    image: 'https://images.unsplash.com/photo-1521295121783-8a321d551ad2?q=80&w=900',
+    date: 'Apr 15, 2026',
+    excerpt: 'Practical, unglamorous advice from travelers who\u2019ve logged thousands of solo miles.',
+    readTime: '6 min read',
+  },
+]
+
+export const blogCategories = ['All', 'Guides', 'Tips', 'Best Destinations', 'Travel News']
